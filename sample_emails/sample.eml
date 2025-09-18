@@ -1,0 +1,15 @@
+From: sender@example.com
+To: recipient@example.com
+Subject: Policy Update Request
+Date: Thu, 18 Sep 2025 12:00:00 +0000
+Message-ID: <sample-1234@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+Hello Team,
+
+Please update my policy POL123 to increase the coverage limit to $500,000 and add a new beneficiary, Jane Doe.
+
+Thanks,
+John Doe

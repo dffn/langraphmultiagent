@@ -1,0 +1,5 @@
+pydantic>=2.5
+pydantic-settings>=2.0
+boto3>=1.28
+# Optional, for graph routing
+langgraph>=0.0.50

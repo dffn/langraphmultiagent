@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n*$py.class\n.env/\n.venv/\nvenv/\nENV/\n.vscode/\n.DS_Store\nThumbs.db\n.env.local\n*.log\n
